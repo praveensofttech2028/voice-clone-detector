@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Node.js dependencies
+node_modules/
+**/node_modules/
+
+# React build output
+build/
+build_old/
+
+# Python generated files
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Large ASVspoof dataset
+ml-service/aasist/LA/
+ml-service/aasist/LA.zip
+
+# Temporary backup files
+*.bak
+*.old
+*~
+
+# AASIST pretrained weights (redistribution permission not verified)
+ml-service/aasist/models/weights/
