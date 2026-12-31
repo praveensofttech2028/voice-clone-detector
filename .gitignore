@@ -36,3 +36,6 @@ ml-service/aasist/LA.zip
 
 # AASIST pretrained weights (redistribution permission not verified)
 ml-service/aasist/models/weights/
+
+# Test audio samples - excluded pending dataset permission verification
+test_demo/
